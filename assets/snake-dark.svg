@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="172" viewBox="0 0 760 172" role="img" aria-labelledby="title desc">
-<title id="title">Contribution Snake</title><desc id="desc">Snake animation on the GitHub profile contribution calendar, 2025-12-21 through 2026-12-21, 5 active days.</desc>
+<title id="title">Contribution Snake</title><desc id="desc">Snake animation on the GitHub profile contribution calendar, 2025-12-21 through 2026-12-22, 5 active days.</desc>
 
 <style>
   .snake-round { animation: show-round 14.00s step-end infinite }
@@ -391,41 +391,42 @@
 <rect x="698.00" y="141" width="10" height="10" rx="2" fill="#24364a"/>
 <rect x="711.00" y="63" width="10" height="10" rx="2" fill="#24364a"/>
 <rect x="711.00" y="76" width="10" height="10" rx="2" fill="#24364a"/>
+<rect x="711.00" y="89" width="10" height="10" rx="2" fill="#24364a"/>
 <g class="still-food"><rect x="529.00" y="128" width="10" height="10" rx="2" fill="#2c9b89"/><rect x="568.00" y="115" width="10" height="10" rx="2" fill="#254d51"/><rect x="620.00" y="102" width="10" height="10" rx="2" fill="#246e69"/><rect x="633.00" y="102" width="10" height="10" rx="2" fill="#246e69"/><rect x="633.00" y="115" width="10" height="10" rx="2" fill="#6be4c9"/></g>
 
 <g class="snake-round round-1">
-  <defs><path id="snake-path-1" d="M599.0000,146.0000 L599.0000,133.0000 L599.0000,120.0000 L586.0000,120.0000 L573.0000,120.0000 L560.0000,120.0000 L547.0000,120.0000 L534.0000,120.0000 L534.0000,133.0000 L547.0000,133.0000 L560.0000,133.0000 L560.0000,120.0000 L573.0000,120.0000 L586.0000,120.0000 L599.0000,120.0000 L612.0000,120.0000 L625.0000,120.0000 L638.0000,120.0000 L638.0000,107.0000 L625.0000,107.0000"/></defs>
-  <rect x="529.00" y="128" width="10" height="10" rx="2" fill="#2c9b89"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.387368;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="568.00" y="115" width="10" height="10" rx="2" fill="#254d51"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.193684;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="620.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.920000;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="633.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.871579;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="633.00" y="115" width="10" height="10" rx="2" fill="#6be4c9"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.823158;1" dur="7s" repeatCount="indefinite"/></rect>
-  <g class="snake-body" fill="#a7b9fc"><g><circle r="2.32" opacity="0.56"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.086413;0.92;1" keyPoints="0;0;0.906073;0.906073"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="2.58" opacity="0.61"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.075611;0.92;1" keyPoints="0;0;0.917814;0.917814"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="2.84" opacity="0.67"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.064810;0.92;1" keyPoints="0;0;0.929555;0.929555"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="3.10" opacity="0.72"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.054008;0.92;1" keyPoints="0;0;0.941296;0.941296"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="3.36" opacity="0.78"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.043206;0.92;1" keyPoints="0;0;0.953036;0.953036"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="3.62" opacity="0.83"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.032405;0.92;1" keyPoints="0;0;0.964777;0.964777"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="3.88" opacity="0.89"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.021603;0.92;1" keyPoints="0;0;0.976518;0.976518"><mpath href="#snake-path-1"/></animateMotion></g>
-<g><circle r="4.14" opacity="0.94"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.010802;0.92;1" keyPoints="0;0;0.988259;0.988259"><mpath href="#snake-path-1"/></animateMotion></g>
+  <defs><path id="snake-path-1" d="M521.0000,94.0000 L521.0000,107.0000 L534.0000,107.0000 L534.0000,120.0000 L534.0000,133.0000 L547.0000,133.0000 L560.0000,133.0000 L573.0000,133.0000 L586.0000,133.0000 L599.0000,133.0000 L612.0000,133.0000 L612.0000,120.0000 L612.0000,107.0000 L625.0000,107.0000 L625.0000,120.0000 L638.0000,120.0000 L651.0000,120.0000 L651.0000,107.0000 L638.0000,107.0000 L625.0000,107.0000 L612.0000,107.0000 L612.0000,120.0000 L599.0000,120.0000 L586.0000,120.0000 L573.0000,120.0000"/></defs>
+  <rect x="529.00" y="128" width="10" height="10" rx="2" fill="#2c9b89"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.153333;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="568.00" y="115" width="10" height="10" rx="2" fill="#254d51"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.920000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="620.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.498333;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="633.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.690000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="633.00" y="115" width="10" height="10" rx="2" fill="#6be4c9"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.575000;1" dur="7s" repeatCount="indefinite"/></rect>
+  <g class="snake-body" fill="#a7b9fc"><g><circle r="2.32" opacity="0.56"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.068410;0.92;1" keyPoints="0;0;0.925641;0.925641"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="2.58" opacity="0.61"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.059859;0.92;1" keyPoints="0;0;0.934936;0.934936"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="2.84" opacity="0.67"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.051308;0.92;1" keyPoints="0;0;0.944231;0.944231"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="3.10" opacity="0.72"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.042756;0.92;1" keyPoints="0;0;0.953526;0.953526"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="3.36" opacity="0.78"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.034205;0.92;1" keyPoints="0;0;0.962821;0.962821"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="3.62" opacity="0.83"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.025654;0.92;1" keyPoints="0;0;0.972115;0.972115"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="3.88" opacity="0.89"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.017103;0.92;1" keyPoints="0;0;0.981410;0.981410"><mpath href="#snake-path-1"/></animateMotion></g>
+<g><circle r="4.14" opacity="0.94"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.008551;0.92;1" keyPoints="0;0;0.990705;0.990705"><mpath href="#snake-path-1"/></animateMotion></g>
 <g><circle r="4.9"/><path d="M2 -1.6h.01 M2 1.6h.01" stroke="#101e2e" stroke-width="1.5" stroke-linecap="round"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.92;1" keyPoints="0;1.000000;1.000000"><mpath href="#snake-path-1"/></animateMotion></g></g>
 </g>
 
 <g class="snake-round round-2">
-  <defs><path id="snake-path-2" d="M651.0000,94.0000 L638.0000,94.0000 L638.0000,107.0000 L638.0000,120.0000 L625.0000,120.0000 L612.0000,120.0000 L599.0000,120.0000 L586.0000,120.0000 L573.0000,120.0000 L573.0000,107.0000 L586.0000,107.0000 L599.0000,107.0000 L612.0000,107.0000 L625.0000,107.0000 L625.0000,120.0000 L612.0000,120.0000 L599.0000,120.0000 L586.0000,120.0000 L573.0000,120.0000 L560.0000,120.0000 L547.0000,120.0000 L547.0000,133.0000 L534.0000,133.0000"/></defs>
-  <rect x="529.00" y="128" width="10" height="10" rx="2" fill="#2c9b89"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.920000;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="568.00" y="115" width="10" height="10" rx="2" fill="#254d51"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.334545;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="620.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.543636;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="633.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.083636;1" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="633.00" y="115" width="10" height="10" rx="2" fill="#6be4c9"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.125455;1" dur="7s" repeatCount="indefinite"/></rect>
-  <g class="snake-body" fill="#a7b9fc"><g><circle r="2.32" opacity="0.56"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.074629;0.92;1" keyPoints="0;0;0.918881;0.918881"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="2.58" opacity="0.61"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.065301;0.92;1" keyPoints="0;0;0.929021;0.929021"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="2.84" opacity="0.67"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.055972;0.92;1" keyPoints="0;0;0.939161;0.939161"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="3.10" opacity="0.72"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.046643;0.92;1" keyPoints="0;0;0.949301;0.949301"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="3.36" opacity="0.78"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.037315;0.92;1" keyPoints="0;0;0.959441;0.959441"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="3.62" opacity="0.83"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.027986;0.92;1" keyPoints="0;0;0.969580;0.969580"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="3.88" opacity="0.89"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.018657;0.92;1" keyPoints="0;0;0.979720;0.979720"><mpath href="#snake-path-2"/></animateMotion></g>
-<g><circle r="4.14" opacity="0.94"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.009329;0.92;1" keyPoints="0;0;0.989860;0.989860"><mpath href="#snake-path-2"/></animateMotion></g>
+  <defs><path id="snake-path-2" d="M625.0000,94.0000 L638.0000,94.0000 L638.0000,107.0000 L625.0000,107.0000 L612.0000,107.0000 L599.0000,107.0000 L586.0000,107.0000 L573.0000,107.0000 L573.0000,120.0000 L560.0000,120.0000 L547.0000,120.0000 L547.0000,133.0000 L534.0000,133.0000 L534.0000,146.0000 L547.0000,146.0000 L560.0000,146.0000 L573.0000,146.0000 L586.0000,146.0000 L599.0000,146.0000 L599.0000,133.0000 L599.0000,120.0000 L612.0000,120.0000 L625.0000,120.0000 L638.0000,120.0000"/></defs>
+  <rect x="529.00" y="128" width="10" height="10" rx="2" fill="#2c9b89"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.480000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="568.00" y="115" width="10" height="10" rx="2" fill="#254d51"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.320000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="620.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.120000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="633.00" y="102" width="10" height="10" rx="2" fill="#246e69"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.080000;1" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="633.00" y="115" width="10" height="10" rx="2" fill="#6be4c9"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.920000;1" dur="7s" repeatCount="indefinite"/></rect>
+  <g class="snake-body" fill="#a7b9fc"><g><circle r="2.32" opacity="0.56"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.071385;0.92;1" keyPoints="0;0;0.922408;0.922408"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="2.58" opacity="0.61"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.062462;0.92;1" keyPoints="0;0;0.932107;0.932107"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="2.84" opacity="0.67"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.053538;0.92;1" keyPoints="0;0;0.941806;0.941806"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="3.10" opacity="0.72"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.044615;0.92;1" keyPoints="0;0;0.951505;0.951505"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="3.36" opacity="0.78"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.035692;0.92;1" keyPoints="0;0;0.961204;0.961204"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="3.62" opacity="0.83"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.026769;0.92;1" keyPoints="0;0;0.970903;0.970903"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="3.88" opacity="0.89"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.017846;0.92;1" keyPoints="0;0;0.980602;0.980602"><mpath href="#snake-path-2"/></animateMotion></g>
+<g><circle r="4.14" opacity="0.94"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.008923;0.92;1" keyPoints="0;0;0.990301;0.990301"><mpath href="#snake-path-2"/></animateMotion></g>
 <g><circle r="4.9"/><path d="M2 -1.6h.01 M2 1.6h.01" stroke="#101e2e" stroke-width="1.5" stroke-linecap="round"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;0.92;1" keyPoints="0;1.000000;1.000000"><mpath href="#snake-path-2"/></animateMotion></g></g>
 </g>
 </svg>

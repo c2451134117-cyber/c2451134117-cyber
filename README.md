@@ -1,51 +1,42 @@
 <div align="center">
-  <h1>Hi 👋, I'm Yanzhou Chen</h1>
-  <p><strong>I build JavaScript userscripts to automate repetitive tasks in the browser.</strong></p>
+  <h1>Yanzhou Chen</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1800&color=287FD0&center=true&vCenter=true&width=510&height=46&lines=Robotics+%26+Computer+Vision;From+pixels+to+pick-and-place" alt="Robotics and Computer Vision · From pixels to pick-and-place" width="510">
+  <p>我在机器人竞赛中做视觉识别和任务控制，平时也画 PCB、写浏览器脚本。</p>
 </div>
 
-## About Me
+## 🤖 Robotics
 
-My public projects cover two browser workflows: matching physics lab questions and sending scheduled messages on Douyin. I work with the browser DOM, check page state before taking action, and handle failures so a retry doesn't repeat a completed action.
+**[睿抗 RAICOM · 机器狗分拣与配送](https://github.com/c2451134117-cyber/ruikang-competition)**
 
-## Featured Projects
+机器狗循迹接近箱体，用激光雷达定位，再从四个角度读取标牌。树莓派 CM5 通过 NCNN 运行 YOLO26，对多帧结果投票，确定红球和蓝球各自的投放位置。
 
-### [Physics Lab Pre-exam](https://github.com/c2451134117-cyber/physics-lab-preexam)
+[任务流程](https://github.com/c2451134117-cyber/ruikang-competition/blob/master/docs/architecture.md) · [多帧投票与复核](https://github.com/c2451134117-cyber/ruikang-competition/blob/master/xgo26_ws/xgo26/inspection_runner.py)
 
-I maintain separate Tampermonkey scripts for two versions of a physics lab pre-exam platform. The newer script matches question text and the full set of answer choices, even when questions and choices appear in a different order. It records a lock in IndexedDB before submitting to prevent duplicate submissions when the network response is inconclusive.
+**[ISCC · 智慧药房配送机器人](https://github.com/c2451134117-cyber/pharmacy_ISCC)**
 
-`JavaScript` · `Tampermonkey` · `IndexedDB` · [Offline tests for matching and early exits](https://github.com/c2451134117-cyber/physics-lab-preexam/blob/b5eddfb2e261daa26a588aa3cd95b33c5a36a20a/tests/szu.test.cjs)
+我和队友用 ROS 1 协调两辆车轮流送样。车载模型识别检验窗口的忙闲状态和等待时间。两车通过 TCP 交接任务，接收端校验车号和序号，过滤重复或过期的消息。
 
-### [Douyin Fire Helper](https://github.com/c2451134117-cyber/douyin-fire-helper)
+[双车通信](https://github.com/c2451134117-cyber/pharmacy_ISCC/blob/main/scripts/tcp_link_v2.py) · [单车网页控制台](https://github.com/c2451134117-cyber/pharmacy_ISCC/blob/main/tools/web_console/README.md)
 
-I maintain a version of [ScriptCat-Douyin-Fire-Helper](https://github.com/dr-190/ScriptCat-Douyin-Fire-Helper) with configurable messages for each day of the week. The script checks the chat title before sending. When a batch is retried, it skips chats where the message already went through that day.
+## 🛠️ Hardware & Browser Tools
 
-`JavaScript` · `Tampermonkey / ScriptCat` · `Browser DOM`
+| 项目 | 实现细节 |
+| --- | --- |
+| [多波形发生器](https://github.com/c2451134117-cyber/ua741cp-waveform-generator-pcb) | 四片 UA741CP 生成正弦波、方波和三角波，附 PCB 工程与 NGspice 仿真。 |
+| [物理实验预习](https://github.com/c2451134117-cyber/physics-lab-preexam) | 按题干和完整选项匹配乱序题目，提交前用 IndexedDB 加锁。[离线测试](https://github.com/c2451134117-cyber/physics-lab-preexam/blob/main/tests/szu.test.cjs) |
+| [抖音续火助手](https://github.com/c2451134117-cyber/douyin-fire-helper) | 在[上游脚本](https://github.com/dr-190/ScriptCat-Douyin-Fire-Helper)基础上校验会话标题，重试时跳过当天已发送成功的会话。 |
 
-## GitHub Activity
+## 🧰 Tech Stack
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Stars and forks across featured projects, plus GitHub followers" width="348">
-  <img src="assets/languages.svg" alt="Language breakdown for the featured projects from GitHub Linguist" width="348">
+  <img src="https://skillicons.dev/icons?i=python,ros,opencv,raspberrypi,linux,js,nodejs,git&perline=8" alt="Python、ROS、OpenCV、Raspberry Pi、Linux、JavaScript、Node.js 和 Git" width="400">
 </p>
+
+## 🐍 Contributions
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-    <img src="assets/snake-light.svg" alt="Snake animation across the past year's GitHub contribution calendar" width="760">
+    <img src="assets/snake-light.svg" alt="贪吃蛇沿着过去一年的 GitHub 贡献日历移动" width="760">
   </picture>
 </p>
-
-## Technologies and Interests
-
-<p align="center">
-  <img src="assets/tech/toolkit.svg" alt="JavaScript, HTML, CSS, Node.js, and GitHub" width="260">
-</p>
-
-`JavaScript` `HTML` `CSS` `Node.js` `GitHub` `Tampermonkey` `ScriptCat` `DOM` `IndexedDB`
-
-I'm interested in how browser scripts can identify the right target as a page changes, confirm whether an action succeeded, and reproduce shuffled inputs and failures in offline tests.
-
-## Contact
-
-[GitHub @c2451134117-cyber](https://github.com/c2451134117-cyber) · [Physics Lab Issues](https://github.com/c2451134117-cyber/physics-lab-preexam/issues) · [Douyin Helper Issues](https://github.com/c2451134117-cyber/douyin-fire-helper/issues)

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="348" height="153" viewBox="0 0 348 153" role="img" aria-labelledby="title desc">
-<title id="title">GITHUB STATS</title><desc id="desc">21 stars, 2 forks, 5 followers</desc>
+<title id="title">GITHUB STATS</title><desc id="desc">21 stars, 2 forks, 6 followers</desc>
 
 <style>
   svg { --bg: #f6f9fc; --line: #cfdae7; --ink: #152840; --muted: #465c75; --accent: #11695c }
@@ -16,7 +16,7 @@
 <text x="20" y="126" font-size="12" fill="var(--muted)">Stars</text>
 <text x="126" y="105" font-size="29" font-weight="700" fill="var(--ink)">2</text>
 <text x="126" y="126" font-size="12" fill="var(--muted)">Forks</text>
-<text x="232" y="105" font-size="29" font-weight="700" fill="var(--ink)">5</text>
+<text x="232" y="105" font-size="29" font-weight="700" fill="var(--ink)">6</text>
 <text x="232" y="126" font-size="12" fill="var(--muted)">Followers</text>
 </g>
 </svg>
